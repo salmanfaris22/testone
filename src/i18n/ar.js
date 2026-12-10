@@ -242,7 +242,6 @@ const DATA = {
   'Share knowledge and invite collaboration': 'نشارك المعرفة وندعو إلى التعاون', 'Our vision': 'رؤيتنا',
   'To nurture a sustainable future by cultivating what thrives naturally, with humility, care, and scientific rigour.': 'أن نرعى مستقبلًا مستدامًا باستزراع ما يزدهر بطبيعته، بتواضع وعناية ودقة علمية.',
   'Mohamed Razali Mohamed, Founder and General Manager of Gulf Aquaculture, holding a fish': 'محمد رزالي محمد، مؤسس الخليج للاستزراع المائي ومديرها العام، يحمل سمكة',
-  'A member of the Gulf Aquaculture team in Abu Dhabi': 'عضوة في فريق الخليج للاستزراع المائي في أبوظبي',
   'Mohamed Razali Mohamed': 'محمد رزالي محمد', 'Founder and General Manager': 'المؤسس والمدير العام', 'The team': 'الفريق', 'Abu Dhabi': 'أبوظبي',
   'This isn’t just a job. It’s a responsibility to the Gulf.': 'ليست مجرد وظيفة، بل مسؤولية تجاه الخليج.',
   'Our regional role': 'دورنا في المنطقة', 'Our role is to serve the sea and the people who depend on it.': 'دورنا أن نخدم البحر والناس الذين يعتمدون عليه.',

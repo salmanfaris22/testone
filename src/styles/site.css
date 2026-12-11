@@ -267,8 +267,8 @@ body.exploring .card-pick, body.intro .card-pick { display: none; }
 .talk-qa dd { margin: 8px 0 0; font-size: 17px; line-height: 1.65; color: var(--text-2); }
 .talk-pull { margin: 34px 0; padding: 0; }
 .talk-pull p { display: inline; padding: 4px 10px; font-size: clamp(21px, 2.3vw, 28px); font-weight: 300; font-style: italic; line-height: 1.75; color: #fff; background: linear-gradient(90deg, var(--shoal), var(--signal-d)); -webkit-box-decoration-break: clone; box-decoration-break: clone; border-radius: 4px; }
-.talk-photo { margin: 0 0 30px; border-radius: 14px; overflow: hidden; background: var(--mist); }
-.talk-photo img { display: block; width: 100%; height: auto; }
+.talk-photo { margin: 30px 0; border-radius: 14px; overflow: hidden; background: var(--mist); }
+.talk-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
 .talk-photo figcaption { padding: 8px 14px 10px; font-size: 13px; color: var(--text-2); }
 .talk-big { margin: clamp(40px, 7vh, 72px) 0 0; padding: clamp(28px, 4vw, 48px) clamp(22px, 4vw, 56px); border-radius: var(--r-l); background: var(--ink); color: var(--on-ink); }
 .talk-big p { font-size: clamp(22px, 3vw, 38px); font-weight: 300; line-height: 1.25; letter-spacing: -0.01em; max-width: 30ch; }

@@ -22,10 +22,10 @@ export const SITE = {
 export const ABOUT = 'Gulf Aquaculture is a marine fish hatchery company and a subsidiary of Emirates Consortium (EmCon). It raises fry of high-value fish that are native to the Gulf and supplies them to farms across the region, so that farmers can build their businesses on local species rather than imported ones.';
 export const STORY = [
   { when: 'January 2023', what: 'Founded, with a pilot hatchery on Balghailam Island in Abu Dhabi.' },
-  { when: '2023', what: 'A joint venture between Emirates Consortium and Hibiscus Capital Investment, begun with a simple idea: aquaculture designed for this region, not imported from elsewhere.' },
+  { when: '2023', what: 'Emirates Consortium and Hibiscus Capital Investment become partners in the company.' },
   { when: '2024', what: 'Hamour larvae and fry produced at scale for the first time, and the first fry sold to commercial farms in the Gulf.' },
   { when: '2024', what: 'The Balghailam Island hatchery proves the concept in operation.' },
-  { when: 'February 2025', what: 'First place at the Sheikh Mansour Agriculture Award.' },
+  { when: 'February 2025', what: 'Winner of the Sheikh Mansour Agriculture Award.' },
   { when: 'November 2025', what: 'The UAE Government awards the long-term lease of the Sheikh Khalifa Marine Research Centre in Umm Al Quwain.' },
   { when: 'March 2026', what: 'BAP (Best Aquaculture Practices) certification for both assets, Balghailam Island and SKMRC.' },
   { when: 'Today', what: 'Two sites: SKMRC, one of the largest marine hatcheries in the region, and the Balghailam pilot hatchery, which is being expanded.' },
@@ -40,7 +40,7 @@ export const NUMBERS = [
   { v: '14', unit: '', l: 'laboratories', note: 'Provisioned for ISO/IEC 17025' },
   { v: '7', unit: '', l: 'broodstock species', note: 'Bred on site, all year' },
   { v: '26', unit: '', l: 'recirculating systems', note: 'Monitored from one control room' },
-  { v: '15', unit: 'years', l: 'concession', note: 'Operated by Gulf Aquaculture since November 2025' },
+  { v: '15', unit: 'years', l: 'concession', note: 'In our care from November 2025' },
 ];
 
 // The production cycle, in order. `area` links each phase to a place in the 3D model.

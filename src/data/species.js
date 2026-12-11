@@ -7,7 +7,7 @@ export const SPECIES = [
     about: 'Hamour is a reef predator with firm white flesh and the highest market price of any local fish. Wild stocks in the Gulf are under heavy fishing pressure, so hatchery-raised fry matter both for farms and for restocking.',
     facts: [['120 cm', 'Largest recorded length'], ['Reefs, estuaries, mangroves', 'Where it lives'], ['Fish, shrimp, crabs', 'What it eats'], ['Female first, later male', 'How it breeds']],
     farm: 'Stocked in sea cages. Slow growing, premium value.',
-    supply: ['First Hamour fry sold to the local market in 2024', 'Juveniles supplied to a local company since 2024', 'Part of the 20 million fry target for 2026'],
+    supply: ['First Hamour fry sold to the local market in 2024', 'Sold as juveniles to a UAE farm from 2024', 'Part of the 20 million fry target for 2026'],
     anatomy: [
       { at: [0.05, -0.02], side: 'l', t: 'Large mouth', d: 'An ambush hunter that swallows prey whole.' },
       { at: [0.42, -0.07], side: 'd', t: 'Orange-brown spots', d: 'The pattern that gives the species its name.' },
@@ -22,7 +22,7 @@ export const SPECIES = [
     about: 'A warm-water snapper with good growth and a clean, sweet flesh that sells well across the Middle East. It converts feed efficiently and reaches harvest size on a predictable schedule.',
     facts: [['100 cm', 'Largest recorded length'], ['Coastal and offshore reefs', 'Where it lives'], ['Fish, crustaceans, squid', 'What it eats'], ['12 to 100 m', 'Usual depth']],
     farm: 'Low-density cages or well-managed land systems. Efficient feed conversion.',
-    supply: ['Hatchery and nursery production alongside grouper', 'Juveniles supplied to a local company since 2024', 'Oman fry supply agreement from December 2025'],
+    supply: ['Hatchery and nursery production alongside grouper', 'Sold as juveniles to a UAE farm from 2024', 'Oman fry supply agreement from December 2025'],
     anatomy: [
       { at: [0.1, 0.07], side: 'l', t: 'Steep forehead', d: 'A deep head with a pointed snout.' },
       { at: [0.48, -0.1], side: 'd', t: 'Even red body', d: 'Rose-red above, silvery pink below.' },
@@ -65,7 +65,7 @@ export const SPECIES = [
     about: 'Seabream has been farmed in the Gulf for decades, so its feeding, breeding and health care are well understood. It prefers slightly cooler water than grouper and snapper and spawns in winter.',
     facts: [['50 cm', 'Largest recorded length'], ['Shallow coastal water', 'Where it lives'], ['Molluscs, crustaceans, small fish', 'What it eats'], ['Male first, later female', 'How it breeds']],
     farm: 'Well-understood protocols. Suits mixed-species farms, retail and hospitality supply.',
-    supply: ['Seabream broodstock held at SKMRC', 'Oman: Red snapper and seabream fry supply agreement from December 2025'],
+    supply: ['Seabream broodstock held at SKMRC', 'Oman farms: red snapper and Sobaity fry, under contract from December 2025'],
     anatomy: [
       { at: [0.45, 0.24], side: 'u', t: 'Deep silver body', d: 'Tall and flat from side to side.' },
       { at: [0.45, -0.13], side: 'd', t: 'Faint lengthwise lines', d: 'Dark lines following the rows of scales.' },

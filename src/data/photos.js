@@ -13,11 +13,8 @@ export const AREA_PHOTO = {
 };
 export const ITEM_PHOTO = {
   'livefeed/A-1': AREA_PHOTO.livefeed,
-  'broodstock/B-01': { src: P('broodstock-3.webp'), cap: 'Adult Hamour at Gulf Aquaculture\'s first hatchery', r: '4 / 3', site: 'first' },
   'broodstock/B-02': { src: P('broodstock-2.webp'), cap: 'Looking over a broodstock tank at SKMRC', r: '512 / 654', tall: true },
   'broodstock/B-05': AREA_PHOTO.broodstock,
-  'nursery/N-02': { src: P('nursery-2.webp'), cap: 'Juveniles in a nursery tank, first hatchery', r: '4 / 3', site: 'first' },
-  'research/LAB-01': { src: P('research-2.webp'), cap: 'Sample work at the clean bench, first hatchery', r: '4 / 3', site: 'first' },
   'research/LAB-07': AREA_PHOTO.research,
   'visitor/EX-1': { src: P('hamour-adult.webp'), cap: 'An adult Hamour, the orange-spotted grouper', r: '4 / 3' },
   'visitor/EX-3': { src: P('hamra-juvenile.webp'), cap: 'A young Hamra, the Malabar red snapper', r: '852 / 524' },

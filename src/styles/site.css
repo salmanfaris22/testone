@@ -227,10 +227,9 @@ body.exploring .card-pick, body.intro .card-pick { display: none; }
 .about-vision span { font-family: var(--fc); font-weight: 600; font-size: 13px; letter-spacing: 0.02em; color: var(--shoal); }
 .about-vision p { margin-top: 4px; font-size: 17px; line-height: 1.5; font-style: italic; }
 .about-side { position: relative; }
-.about-side::before { content: ''; position: absolute; inset: 12% 4% 4.2em; border-radius: 50% 50% 28px 28px; background: radial-gradient(120% 90% at 50% 20%, #e3f2f6, var(--mist) 60%, #dfeceb); z-index: 0; }
 .about-people { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; justify-items: center; align-items: end; padding: 0 6%; }
 .about-people figure { margin: 0; display: grid; justify-items: center; }
-.about-people img { display: block; width: auto; max-width: 100%; height: auto; max-height: 560px; object-fit: contain; object-position: bottom; filter: drop-shadow(0 24px 22px rgba(11, 43, 60, 0.18)); }
+.about-people img { display: block; width: auto; max-width: 100%; height: auto; max-height: 600px; border-radius: 24px; box-shadow: 0 24px 44px rgba(11, 43, 60, 0.16); }
 .about-people figcaption { margin-top: 10px; display: grid; text-align: center; font-size: 14px; line-height: 1.35; color: var(--text-2); }
 .about-people figcaption b { font-weight: 500; font-size: 15px; color: var(--ink); }
 .about-line { position: relative; z-index: 1; margin-top: 18px; text-align: center; font-size: clamp(18px, 1.8vw, 22px); font-weight: 300; font-style: italic; color: var(--shoal); }

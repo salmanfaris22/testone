@@ -24,9 +24,9 @@ export const SPECIES = [
     farm: 'Low-density cages or well-managed land systems. Efficient feed conversion.',
     supply: ['Hatchery and nursery production alongside grouper', 'Sold as juveniles to a UAE farm from 2024', 'Oman fry supply agreement from December 2025'],
     anatomy: [
-      { at: [0.1, 0.07], side: 'l', t: 'Steep forehead', d: 'A deep head with a pointed snout.' },
+      { at: [0.13, 0.05], side: 'l', t: 'Steep forehead', d: 'A deep head with a pointed snout.' },
       { at: [0.48, -0.1], side: 'd', t: 'Even red body', d: 'Rose-red above, silvery pink below.' },
-      { at: [0.95, 0.0], side: 'r', t: 'Straight-edged tail', d: 'A broad, nearly square tail fin.' },
+      { at: [0.92, 0.0], side: 'r', t: 'Straight-edged tail', d: 'A broad, nearly square tail fin.' },
     ],
     stages: ['broodstock', 'hatchery', 'nursery', 'seacages'],
   },
